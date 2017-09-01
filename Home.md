@@ -1,7 +1,7 @@
 
 Microservices interaction with multiple languages
 
-I have used Nodejs , Python with Flask and Java to create three microservices. They transfer data among themselves using JSON format.I have created UI using jquery and AJAX. UI calls nodejs which call python which in turn calls java service. Some data is also passed in between the services.
+I have used Nodejs, Python with Flask and Java to create three microservices. They transfer data among themselves using JSON format. I have created UI using jquery and AJAX. UI calls nodejs which call python which in turn calls java service. Some data is also passed in between the services.
 
 Test on Windows 7 or Linux
 
@@ -21,25 +21,25 @@ Steps for Node server
 
 node index.js
 
-Terminal would show message
+Terminal would show message -
 Example app listening on port 3000!
 api url = http://localhost:3000/service1
+
 Steps for Python server
 
-Go to python_microservice folder
-Run hello.py
-python hello.py
-api url = http://localhost:5000/calculate/items=john
+1. Go to python_microservice folder
+2. Run hello.py
+3. python hello.py
+   api url = http://localhost:5000/calculate/items=john
 
 Steps for Java Spring server
 
-1.Go to java_micro_service folder.
-2.Go to target folder.
-3.Run following command.
+1. Go to java_micro_service folder.
+2. Go to target folder.
+3. Run following command.
 
-java -jar Invoice-0.0.1-SNAPSHOT.jar
-
-api url = http://localhost:8080/Invoice This sends hello response
+   java -jar Invoice-0.0.1-SNAPSHOT.jar
+   api url = http://localhost:8080/Invoice This sends hello response
 
 
 #To test all services, please run all servers and then use index.html page
