@@ -7,10 +7,10 @@ Test on Windows 7 or Linux
 
 Please install the following
 
-1.Nodejs from https://nodejs.org/en/.
-2.Python 2.7.x
-3.Flask latest version from http://flask.pocoo.org/
-4.JDK version 8
+1. Nodejs from https://nodejs.org/en/.
+2. Python 2.7.x
+3. Flask latest version from http://flask.pocoo.org/
+4. JDK version 8
 
 To test individiual services
 
@@ -22,8 +22,8 @@ Steps for Node server
 node index.js
 
 Terminal would show message -
-Example app listening on port 3000!
-api url = http://localhost:3000/service1
+  Example app listening on port 3000!
+  api url = http://localhost:3000/service1
 
 Steps for Python server
 
