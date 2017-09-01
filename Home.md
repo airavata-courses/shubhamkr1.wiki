@@ -16,8 +16,8 @@ To test individiual services
 
 Steps for Node server
 
-1.Go to node_microservice folder.
-2.Run index.js file
+1. Go to node_microservice folder.
+2. Run index.js file
 
 node index.js
 
