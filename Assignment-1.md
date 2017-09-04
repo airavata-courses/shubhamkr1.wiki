@@ -19,12 +19,12 @@ Please install the following
 4. JDK version 8
 
 After python installation , run following-
-pip install requests
+ *  pip install requests
 
 
 After node installation , run following-
-npm install sqlite3
-nom install request
+ *  npm install sqlite3
+ *  npm install request
 
 To test individiual services
 
