@@ -59,7 +59,7 @@ Steps for Java Spring server
 
    java -jar Invoice-0.0.1-SNAPSHOT.jar
 
-   api url = http://localhost:8080/Invoice This sends hello response
+   api url = http://localhost:8080/invoice This sends hello response
 
 
 #To test all services, please run all servers and then use index.html page. This page is present in api_server/static folder.
