@@ -17,6 +17,7 @@ Please install the following
 2. Python 2.7.x
 3. Flask latest version from http://flask.pocoo.org/
 4. JDK version 8
+5. Maven
 
 After python installation , run following-
  *  pip install requests
@@ -26,7 +27,7 @@ After node installation , run following-
  *  npm install sqlite3
  *  npm install request
 
-To test individiual services
+To test individual services
 
 Steps for Node server
 
@@ -50,8 +51,11 @@ Steps for Python server
 Steps for Java Spring server
 
 1. Go to java_microservice folder.
-2. Go to target folder.
-3. Run following command.
+2. Run following command.
+   
+   mvn clean install
+
+3. Go to target folder.
 
    java -jar Invoice-0.0.1-SNAPSHOT.jar
 
