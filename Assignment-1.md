@@ -44,6 +44,7 @@ Steps for Python server
 1. Go to python_microservice folder
 2. Run hello.py
 3. python hello.py
+
    api url = http://localhost:5000/calculate/items=john
 
 Steps for Java Spring server
@@ -53,6 +54,7 @@ Steps for Java Spring server
 3. Run following command.
 
    java -jar Invoice-0.0.1-SNAPSHOT.jar
+
    api url = http://localhost:8080/Invoice This sends hello response
 
 
