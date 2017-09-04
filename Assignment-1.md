@@ -18,6 +18,14 @@ Please install the following
 3. Flask latest version from http://flask.pocoo.org/
 4. JDK version 8
 
+After python installation , run following-
+pip install requests
+
+
+After node installation , run following-
+npm install sqlite3
+nom install request
+
 To test individiual services
 
 Steps for Node server
@@ -48,4 +56,4 @@ Steps for Java Spring server
    api url = http://localhost:8080/Invoice This sends hello response
 
 
-#To test all services, please run all servers and then use index.html page
+#To test all services, please run all servers and then use index.html page. This page is present in api_server/static folder.
