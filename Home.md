@@ -4,9 +4,8 @@ Microservices interaction with multiple languages
 I have used Nodejs, Python with Flask and Java to create three microservices. They transfer data among themselves using JSON format. I have created UI using jquery and AJAX. UI calls nodejs which call python which in turn calls java service. Some data is also passed in between the services.
 
 
-Architechture 
-
-![Diagram](https://imgur.com/Ob44Mpq)
+Architechture diagram Link
+<https://imgur.com/Ob44Mpq/>
 
 Test on Windows 7 or Linux
 
