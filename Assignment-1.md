@@ -27,7 +27,7 @@ After node installation , run following-
  *  npm install sqlite3
  *  npm install request
 
-To test individual services
+To test individual services, please run all services, as one service is calling another.
 
 Steps for Node server
 
@@ -62,4 +62,4 @@ Steps for Java Spring server
    api url = http://localhost:8080/invoice This sends hello response
 
 
-#To test all services, please run all servers and then use index.html page. This page is present in api_server/static folder.
+To test all services, please run all servers and then use index.html page. This page is present in api_server/static folder.
