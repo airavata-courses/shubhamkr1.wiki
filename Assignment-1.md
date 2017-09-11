@@ -67,5 +67,4 @@ Steps to run UI on server
    python UIserver.py
 3. Open browser and type http://localhost:5555/
 
-To test all services, please run all servers and then use User Interface to test the working of services.
-Expected output - 
+To test all services, please run all servers and then use User Interface to test the working of services. 
