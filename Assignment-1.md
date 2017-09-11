@@ -7,7 +7,7 @@ I have used Nodejs, Python with Flask and Java to create three microservices. Th
 Architechture diagram Link
 <https://imgur.com/a/MQ2zj/>
 
-Description: API server is calling all three services. "Nodejs" service is fetching item name from SQLite3 database and calling python service. Python service takes item name argument and call java service. Java service is returning hello to UI.  
+Description: API server is calling all three services. "Nodejs" service is fetching item name from SQLite3 database and calling python service. Python service takes item name argument and call java service. Java service is returning hello to UI. Each service append a string to the request send to UI. Python service also appends item_name json object send to it through nodejs. 
 
 Test on Windows 7 or Linux
 
@@ -61,5 +61,11 @@ Steps for Java Spring server
 
    api url = http://localhost:8080/invoice This sends hello response
 
+Steps to run UI on server
+1. Go to UI folder
+2. run following command 
+   python UIserver.py
+3. Open browser and type http://localhost:5555/
 
-To test all services, please run all servers and then use index.html page. This page is present in api_server/static folder.
+To test all services, please run all servers and then use User Interface to test the working of services.
+Expected output - 
