@@ -10,3 +10,5 @@
 </table>
 
 Please refer the Jira Issue page for more details.
+
+I have created a separate repository for airavata CLI tool. Link -> https://github.com/shubhamkr1/airavata-CLI/tree/master
