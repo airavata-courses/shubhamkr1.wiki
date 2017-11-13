@@ -1,4 +1,4 @@
-Repo Link - <https://github.com/shubhamkr1/SharingService/tree/master/sharing-registry>
+Repo Link - <https://github.com/shubhamkr1/SharingService>
 
 
 For this Assignment, I have to look into Sharing Registry Service module in Airavata. The goal is to add a new enum field called groupVisibility in UserGroup Entity.
