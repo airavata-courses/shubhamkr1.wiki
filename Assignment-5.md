@@ -1,3 +1,6 @@
+Repo Link - <https://github.com/shubhamkr1/SharingService/tree/master/sharing-registry>
+
+
 For this Assignment, I have to look into Sharing Registry Service module in Airavata. The goal is to add a new enum field called groupVisibility in UserGroup Entity.
 
 Sharing registry server project use Java Persistence as Object to Relation Mapping(ORM). Projects are built using Maven.
