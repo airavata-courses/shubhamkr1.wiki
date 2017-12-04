@@ -1,4 +1,4 @@
-As discussed with Suresh, for my assignment 6 and 7, I will be working on Developing more airavata python samples in python sdk module . I will break up this work into assignment 6 and 7.
+For my assignment 6 and 7, I will be working on Developing more airavata python samples in python sdk module . I will break up this work into assignment 6 and 7.
 
 I see the current code is written in Python 2.7 and requires Thrift 0.10.0 compile.
 
