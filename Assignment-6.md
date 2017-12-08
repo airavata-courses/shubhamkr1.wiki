@@ -12,7 +12,8 @@ Dependencies -
 Python 2.7
 Thrift 0.10.0
 
-Steps to run code -
+**Steps to run code -**
+
 First add all the required details in airavata-client.properties file present in airavata\airavata-api\airavata-client-sdks\airavata-python-sdk\src\main\resources\conf. Please provide hotname, port no. username, gateway id and token.
 
 To generate token run following command with your username and password -
