@@ -2,6 +2,8 @@ Welcome to the AppCatalogCLI wiki!
 
 Repo Link : https://github.com/shubhamkr1/AppCatalogCLI
 
+Pull request : https://github.com/apache/airavata/pull/147
+
 Status : Complete. Import of Modules, Interface and Deployment is working.
 
 In the Browse Application Modules page, the App Catalog section list all the Modules, Interface and Deployment used to create experiment on that Gateway Instance. Currently, all these details are either created or added manually. My goal is to automate this process by exporting these details into a JSON file which then can be imported into new installation.
