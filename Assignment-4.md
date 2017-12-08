@@ -1,6 +1,6 @@
 Welcome to the AppCatalogCLI wiki!
 
-Repo Link : https://github.com/shubhamkr1/AppCatalogCLI
+Repo Link : https://github.com/shubhamkr1/airavata/tree/appcatalog_cli/airavata-api/airavata-client-sdks/airavata-python-sdk/src/main/resources/samples
 
 Pull request : https://github.com/apache/airavata/pull/147
 
@@ -24,9 +24,9 @@ URL provided above should be the URL of gateway from which you want to export Ap
 
 2. Give GatewayId and AccessToken in airavata.ini file
 
-3. Run export.py . It takes one parameter USERNAME.
+3. Run export_application_catalog.py . It takes one parameter USERNAME.
 
-``` python3 export.py getdeploy USERNAME```
+``` python3 export_application_catalog.py getdeploy USERNAME```
 
 Three files will generate - DeploysData.txt, InterfaceData.txt and NodulesData.txt. These file contain all the required data to import in JSON format.
 
@@ -40,9 +40,9 @@ URL provided above should be the URL of gateway to which you want to import Appl
 
 2. Give Username, GatewayId and AccessToken in airavata.ini
 
-3. Run import2.py
+3. Run import_application_catalog.py
 
-``` python3 import2.py ```
+``` python3 import_application_catalog.py ```
 
 
 
