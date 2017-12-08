@@ -1,4 +1,4 @@
-Repo Link - <https://github.com/shubhamkr1/SharingService>
+Repo Link - <https://github.com/shubhamkr1/airavata/tree/group_visibility/modules/sharing-registry>
 
 JIRA issue - <https://issues.apache.org/jira/browse/AIRAVATA-2592>
 
