@@ -14,27 +14,27 @@ I have written python code to export data in JSON format into a text file.I have
 
 To export all modules, interface and deployments in JSON format
 
-1. Generate accesstoken using following command -
+1. Generate Accesstoken using following command -
 
 ``` curl --data "username=USERNAME&password=PASSWORD" https://dev.apptestdrive.airavata.org/api-login```
 
-URL procided above shouldbe the URL of gateway you want to export Application Catalog
+URL provided above should be the URL of gateway from which you want to export Application Catalog
 
-2. Give GatewayId and AccessToken in airavata.ini
+2. Give GatewayId and AccessToken in airavata.ini file
 
-3. Run export.py . It take one parameter USERNAME.
+3. Run export.py . It takes one parameter USERNAME.
 
 ``` python3 export.py getdeploy USERNAME```
 
-Three files will generate - DeploysData.txt, InterfaceData.txt and NodulesData.txt.
+Three files will generate - DeploysData.txt, InterfaceData.txt and NodulesData.txt. These file contain all the required data to import in JSON format.
 
 To import all modules, interface and deployments
 
-1. Generate accesstoken using following command -
+1. Generate Accesstoken using following command -
 
 ``` curl --data "username=USERNAME&password=PASSWORD" https://dev.apptestdrive.airavata.org/api-login```
 
-URL procided above shouldbe the URL of gateway you want to import Application Catalog
+URL provided above should be the URL of gateway to which you want to import Application Catalog
 
 2. Give Username, GatewayId and AccessToken in airavata.ini
 
