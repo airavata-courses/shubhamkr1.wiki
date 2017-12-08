@@ -2,6 +2,13 @@ Repo Link - <https://github.com/shubhamkr1/SharingService>
 
 JIRA issue - <https://issues.apache.org/jira/browse/AIRAVATA-2592>
 
+Pull request - https://github.com/apache/airavata/pull/145
+
+Changes -
+Added group_visibility field in UserGroup class.
+Code change in UserEntity.java
+Change Sharing thrift file
+Generate Thrift stubs
 
 For this Assignment, I have to look into Sharing Registry Service module in Airavata. The goal is to add a new enum field called groupVisibility in UserGroup Entity.
 
@@ -22,13 +29,5 @@ Documentation-
 API details-
 
 ```http://airavata.readthedocs.io/en/latest/Sharing-Docs/```
-
-
-Status - Made changes to sharing thrift file and compiled to create new stubs.
-         Run maven install for Sharing service stubs locally.
-
-
-
-
 
  
