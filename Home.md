@@ -1,6 +1,8 @@
 # Final Report
 
-This wiki lists my contributions to Apache Airavata as part of the Science Gateway Architecture Fall 2017 course. The details of the assignments and the problems that I worked on throughout the course are given below. For more details, please refer the links given in each of the assignment section.
+![Apache Airavata](http://airavata.apache.org/assets/img/airavata-brand.png)
+
+Following report lists my contributions to Apache Airavata as part of the Science Gateway Architecture Fall 2017 course. The details of the assignments and problems that I worked on throughout the course are given below. For more details, please refer the links given in each of the assignment section.
 
 ## Assignment 3
  
