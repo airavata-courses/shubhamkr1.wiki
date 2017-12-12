@@ -22,6 +22,12 @@ Git Repo – https://github.com/shubhamkr1/airavata-CLI/tree/master
 ### Evaluation :
 Tested on Jetstream VM using Ubuntu 16.04 OS.
 
+### Related Communication  :  
+
+https://lists.apache.org/thread.html/692d8fc26f36d24ce692d1b753ea963f8c47e3365907a1a83501d812@%3Cdev.airavata.apache.org%3E
+
+https://lists.apache.org/thread.html/04b2d8cb9006b75307d5e58b7e92573d90d54475de7ec5219e3c33e5@%3Cdev.airavata.apache.org%3E
+
 ### Related Wiki :
 https://github.com/airavata-courses/shubhamkr1/wiki/Assignment-3
 
@@ -44,8 +50,12 @@ I tested the code on new Gateway Instance. I imported the Applicatio Catalog det
 Pull Request : https://github.com/apache/airavata/pull/147
 
 ### Related communication:
-Following the archive link to discussion in mailing list for this assignment –
+
 https://lists.apache.org/thread.html/e0919efcbfa4e5b210503d04f738ccab412efa6164826b6f740553a2@%3Cdev.airavata.apache.org%3E
+
+https://lists.apache.org/thread.html/0b3c05a7450aa9e46d857b7b17152c9d0b68ad8924ffae368388431e@%3Cdev.airavata.apache.org%3E
+
+https://lists.apache.org/thread.html/afbbb2de02d2619d69a76c8111b9e730bdef91028764d13e0de46eed@%3Cdev.airavata.apache.org%3E
 
 ### Related Wiki :
 https://github.com/airavata-courses/shubhamkr1/wiki/Assignment-4
@@ -102,4 +112,11 @@ https://lists.apache.org/thread.html/b51a11577d411bf0e5ae4a96d9d88528538b3592cb8
 https://github.com/airavata-courses/shubhamkr1/wiki/Assignment-6
 
 https://github.com/airavata-courses/shubhamkr1/wiki/Assignment-7
+
+### Other discussions on dev mailing list :
+
+https://lists.apache.org/thread.html/9c51342d33e8c20d9f2578d0776667a40ca6f7ac4254961fd759dd70@%3Cdev.airavata.apache.org%3E
+
+https://lists.apache.org/thread.html/944ef75ba54e305e279883fc42ab63d4e051e292de716b8a3c864d36@%3Cdev.airavata.apache.org%3E
+ 
 
