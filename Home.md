@@ -31,13 +31,13 @@ Create CLI tool to export Application Catalog information
 
 In the Browse Application Modules page, the App Catalog section list all the Modules, Interface and Deployment used to create experiment on that Gateway Instance. Currently, all these details are either created or added manually. The goal here was to automate this process by exporting these details into a JSON file which then can be imported into new installation.
 
-**JIRA **- https://issues.apache.org/jira/browse/AIRAVATA-2559
+**JIRA**- https://issues.apache.org/jira/browse/AIRAVATA-2559
 
 ### Solution method :
-I checked the related API functions and data structure used for Application Modules, Interface and Deployment objects. I consulted Marcus for technical details, code related issues and some idea on how to create object and import them.
+I checked the related API functions and data structure used for Application Modules, Interface and Deployment objects. I consulted Marcus for technical details, code related issues and some idea on how to create objects and import them.
 
 ### Evaluation :
-I tested the code on new Gateway Instance. I imported the details from https://dev.testdrive.airavata.org/ and imported into http://dev.apptestdrive.airavata.org/
+I tested the code on new Gateway Instance. I imported the Applicatio Catalog details from https://dev.testdrive.airavata.org/ and imported into http://dev.apptestdrive.airavata.org/.
 
 Pull Request : https://github.com/apache/airavata/pull/147
 
